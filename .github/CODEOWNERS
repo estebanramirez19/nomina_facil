@@ -1,0 +1,10 @@
+# CODEOWNERS - Nómina Fácil
+# Responsables de revisión de cambios
+
+# Configuración DevOps y GitHub
+/.github/ @AndyRodriguez12
+
+# Archivos relacionados con Docker
+/docker/ @AndyRodriguez12
+Dockerfile @AndyRodriguez12
+docker-compose.yml @AndyRodriguez12
