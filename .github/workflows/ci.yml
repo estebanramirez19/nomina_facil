@@ -1,0 +1,25 @@
+name: CI - Nómina Fácil
+
+on:
+  push:
+    branches:
+      - develop
+  pull_request:
+    branches:
+      - develop
+      - main
+
+jobs:
+  validacion-inicial:
+    name: Validación inicial del repositorio
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obtener código del repositorio
+        uses: actions/checkout@v6
+
+      - name: Mostrar información de validación
+        run: |
+          echo "Iniciando validación de Nómina Fácil"
+          echo "Rama: ${{ github.ref_name }}"
+          echo "Validación inicial completada"
