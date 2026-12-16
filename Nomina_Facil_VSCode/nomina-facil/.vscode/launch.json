@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Abrir Nómina Fácil",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/servidor.mjs",
+      "serverReadyAction": {
+        "pattern": "Nómina Fácil en (http://127[.]0[.]0[.]1:[0-9]+)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    }
+  ]
+}
